@@ -1,0 +1,286 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+img{
+    display: block;
+}
+ul,ol{
+    list-style-type: none;
+}
+.title{
+    display: flex;
+    justify-content: center;
+}
+.Custom_Btn{
+    color: #FFF;
+    text-align: center;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 25px;
+    padding: 15px 40px;
+    border-radius: 10px;
+    background: #6A4DF4;
+    border: 0;
+}
+/*-----------------------------------------------------*/
+.navbar{
+    padding: 0;
+    position: absolute;
+    width: 100%;
+    top: 50px;
+}
+.navbar .navbar-brand{
+    padding: 0;
+}
+.navbar .navbar-nav{
+    column-gap: 70px;
+}
+.navbar .nav-link{
+    padding: 0 !important;
+    color: red;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25px;
+}
+/*-----------------------------------------------------*/
+#Banner_Part{
+    background: url(Images/Agency_Banner.png) no-repeat center / cover;
+}
+#Banner_Part .overlay{
+    background: rgba(0,0,0,0.6);
+    padding: 350px 0 250px;
+}
+#Banner_Part .overlay .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#Banner_Part .overlay .container h1{
+    max-width: 950px;
+    color: #FFFFFF;
+}
+#Banner_Part .overlay .container p{
+    max-width: 620px;
+    color: #FFFFFF;
+}
+/*-----------------------------------------------------*/
+#Success_Part{
+    padding-top: 170px;
+}
+#Success_Part .container{
+    padding: 70px 50px 80px 50px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background: #E0FFF9;
+}
+#Success_Part .container h3{
+    color: #6A4DF4;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+}
+#Success_Part .container h2{
+    color: #151515;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+    width: 270px;
+}
+#Success_Part .container .text .item h4{
+    color: #151515;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+}
+#Success_Part .container .text {
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 110px;
+}
+#Success_Part .container .text .item p{
+    color: #151515;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+}
+/*-----------------------------------------------------*/
+#Service_Part{
+    padding: 150px 0 30px;
+}
+.Service_Title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.Service_Title h2{
+    color: #151515;
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.Service_Title p{
+    color: #737373;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+    width: 500px;
+    margin: 20px auto 0;
+}
+#Service_Part .container .row{
+    row-gap: 25px;
+}
+#Service_Part .main{
+    padding: 80px 50px 45px;
+    border-radius: 20px;
+    transition: .5s;
+}
+#Service_Part .main:hover{
+    box-shadow: 0 0 10px 2px rgba(0,0,0,0.25);
+}
+#Service_Part .main h3{
+    color: #151515;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 40px auto 20px;
+}
+#Service_Part .main p{
+    color: #151515;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+}
+/*-----------------------------------------------------*/
+#Work_Part{
+    padding: 150px 0 30px;
+}
+.Work_Title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.Work_Title h2{
+    color: #151515;
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.Work_Title p{
+    color: #737373;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+    width: 500px;
+    margin: 20px auto 0;
+}
+#Work_Part .container .row{
+    row-gap: 25px;
+}
+#Work_Part .main{
+    padding: 80px 50px 45px;
+    border-radius: 20px;
+    transition: .5s;
+}
+#Work_Part .main:hover{
+    box-shadow: 0 0 10px 2px rgba(0,0,0,0.25);
+}
+#Work_Part .main h3{
+    color: #151515;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 40px auto 20px;
+}
+#Work_Part .main p{
+    color: #151515;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+}
+.Work_Image{
+    width: 100%;
+}
+/*-----------------------------------------------------*/
+#Agency_Part{
+    padding: 150px 0 30px;
+}
+.Agency_Title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.Agency_Title h2{
+    color: #151515;
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.Agency_Title p{
+    color: #737373;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+    width: 500px;
+    margin: 20px auto 0;
+}
+.Agency_Image{
+    border-radius: 1px;
+    width: 100%;
+}
+#Agency_Part .container .row{
+    row-gap: 25px;
+}
+#Agency_Part .main{
+    padding: 80px 50px 45px;
+    border-radius: 20px;
+    transition: .5s;
+}
+#Agency_Part .main:hover{
+    box-shadow: 0 0 10px 2px rgba(0,0,0,0.25);
+}
+#Agency_Part .main h3{
+    color: #151515;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 40px auto 20px;
+}
+#Agency_Part .main p{
+    color: #151515;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px
+}
+/*-----------------------------------------------------*/
